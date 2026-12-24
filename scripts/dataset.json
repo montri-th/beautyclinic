@@ -1,0 +1,155 @@
+{
+ "registryId": "research.TH.beauty_clinic",
+ "datasetKey": "beautyClinic",
+ "datasetName": "CityMETER Beauty Clinic Thailand",
+ "nameTh": "คลินิกความงาม",
+ "masterTitle": "CityMETER Beauty Clinic Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_HOST_VENUES"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "provinceLinks": [
+  {
+   "id": "citymeter_shopping_center_id",
+   "status": "host_join_method",
+   "ok": [
+    "explicit_host_identity_source_supported",
+    "named_branch_point_and_venue"
+   ]
+  }
+ ],
+ "listed": [
+  {
+   "clinic_count_role": [
+    "include_source_listed_clinic_candidate"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "clinic_count_role"
+ ],
+ "reviewWords": {
+  "exclude_product_service_center": "scope",
+  "exclude_noncore_format": "scope",
+  "exclude_nonadditive_reference": "duplicate",
+  "hold_scope_identity_or_operation": "held"
+ },
+ "segments": [
+  {
+   "key": "mall",
+   "th": "ในศูนย์การค้า",
+   "short": "ศูนย์การค้า",
+   "en": "In shopping centres",
+   "shortEn": "Malls",
+   "when": [
+    {
+     "retail_channel": [
+      "community_mall",
+      "shopping_center"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "office",
+   "th": "ในอาคารสำนักงาน",
+   "short": "สำนักงาน",
+   "en": "In office buildings",
+   "shortEn": "Offices",
+   "when": [
+    {
+     "retail_channel": [
+      "commercial_building",
+      "office",
+      "office_building",
+      "office_tower"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "standalone",
+   "th": "อาคารเดี่ยว",
+   "short": "อาคารเดี่ยว",
+   "en": "Standalone",
+   "shortEn": "Standalone",
+   "when": [
+    {
+     "retail_channel": [
+      "standalone",
+      "standalone_or_unlinked"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other_host",
+   "th": "ในโรงพยาบาล โรงแรม สนามบิน",
+   "short": "สถานที่อื่น",
+   "en": "In hospitals, hotels and airports",
+   "shortEn": "Other hosts",
+   "when": [
+    {
+     "retail_channel": [
+      "airport",
+      "fuel_station",
+      "hospital",
+      "hotel"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "unstated",
+   "th": "แหล่งไม่ระบุรูปแบบที่ตั้ง",
+   "short": "ไม่ระบุ",
+   "en": "No stated setting",
+   "shortEn": "Unstated",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "selected_branch_point"
+  ],
+  "host": [
+   "host_place_point"
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "citymeter_shopping_center_id",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "source_supported_match",
+    "source_qualified_named_host_identity"
+   ]
+  },
+  {
+   "id": "common_retail_venue_ids",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "source_supported_match",
+    "source_qualified_named_host_identity"
+   ]
+  }
+ ],
+ "personLabel": "คลินิกความงาม (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a branch a beauty-clinic brand's own source lists — not a field-verified clinic, and not a medical licence record",
+ "countRuleTh": "นับหนึ่งรายการต่อสาขาคลินิกความงามที่แหล่งของแบรนด์ระบุ ที่ระบุจังหวัดได้ ไม่รวมศูนย์ขายสินค้า รายการซ้ำ และรายการที่ทะเบียนวิจัยพักไว้",
+ "countRuleEn": "One count per beauty-clinic branch a brand's own source lists, with a province; product centres, duplicates and listings the research register holds are not counted.",
+ "limitations": [
+  "Listings are source observations (clinic brands' own branch lists), not field-verified operating beauty clinics.",
+  "Coverage is what the research collected, not a census of every one of the beauty clinics in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}
