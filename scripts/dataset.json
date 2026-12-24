@@ -114,12 +114,18 @@
   }
  ],
  "point": {
-  "strict": true,
   "own": [
    "selected_branch_point"
   ],
   "host": [
    "host_place_point"
+  ],
+  "unverified": [
+   "not_selected"
+  ],
+  "raw": [
+   "raw_source_latitude",
+   "raw_source_longitude"
   ]
  },
  "venueLinks": [
@@ -140,6 +146,37 @@
    ]
   }
  ],
+ "logos": {
+  "tab": {
+   "name": "17_BRAND_LOGOS",
+   "key": [
+    "brand_id",
+    "logo_asset_id"
+   ],
+   "brandKey": [
+    "brand_id",
+    "logo_asset_id"
+   ]
+  },
+  "status": {
+   "collected": "own",
+   "not_found": "none",
+   "not_collected": "none"
+  },
+  "roleColumn": "logo_role",
+  "roles": {
+   "brand_primary": "brand",
+   "shared_chain_banner": "shared_banner",
+   "none": "none",
+   "": "none"
+  },
+  "darkColumn": {
+   "column": "recommended_surface",
+   "values": [
+    "dark"
+   ]
+  }
+ },
  "personLabel": "คลินิกความงาม (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a branch a beauty-clinic brand's own source lists — not a field-verified clinic, and not a medical licence record",
  "countRuleTh": "นับหนึ่งรายการต่อสาขาคลินิกความงามที่แหล่งของแบรนด์ระบุ ที่ระบุจังหวัดได้ ไม่รวมศูนย์ขายสินค้า รายการซ้ำ และรายการที่ทะเบียนวิจัยพักไว้",
@@ -147,7 +184,7 @@
  "limitations": [
   "Listings are source observations (clinic brands' own branch lists), not field-verified operating beauty clinics.",
   "Coverage is what the research collected, not a census of every one of the beauty clinics in Thailand.",
-  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
   "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
   "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
   "Do not infer sales, footfall, income or demand from presence."
