@@ -9,6 +9,7 @@ export const DATASET = Object.freeze({
   nameEn: "Beauty Clinic",
   nameTh: "คลินิกความงาม",
   nounTh: "คลินิกความงาม",
+  nounEn: "beauty clinics",
   footName: "Beauty Clinic Thailand",
   sourceTh: 'ชีตวิจัย CityMETER',
   sourceEn: 'CityMETER research register',
