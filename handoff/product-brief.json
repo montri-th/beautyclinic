@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-beauty-clinic",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/beautyclinic",
   "liveUrl": "https://montri-th.github.io/beautyclinic/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/beautyclinic/",
-  "releaseTag": "20261225-r1",
+  "releaseTag": "20261225-r2",
   "delivery": {
-    "cacheTag": "?v=20261225-r1"
+    "cacheTag": "?v=20261225-r2"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -53,25 +53,25 @@
     "passTheCountRule": 1019,
     "withoutAProvince": 8,
     "outOfTotals": 40,
-    "positionNotVerified": 187
+    "positionNotVerified": 179
   },
   "areaMeasure": "brands; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "firstAha": {
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
     "fixtures": {
       "areas": [
-        "CMN-TH-X75DE24017E",
+        "CMN-TH-XE4EE678023",
         "CMN-TH-0001",
-        "CMN-TH-XE4EE678023"
+        "CMN-TH-7E7A5ECD6B"
       ],
       "names": [
-        "ย่านบางกะปิ (แกนการค้าลาดพร้าว)",
+        "รังสิต–ฟิวเจอร์พาร์ค",
         "สยาม",
-        "รังสิต–ฟิวเจอร์พาร์ค"
+        "ย่านเซ็นทรัลพระราม 2"
       ],
-      "brands": 27,
+      "brands": 50,
       "totalBrands": 153,
-      "listings": 43,
+      "listings": 91,
       "totalListings": 1283
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
@@ -94,11 +94,75 @@
     "notDrawn": "a shop's unit inside the mall",
     "withoutASite": "the building the mall's own point stands in"
   },
+  "venueLinks": {
+    "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
+    "listings": 588,
+    "passTheCountRule": 588,
+    "confirmedByTheReviewOfPublicTenantRosters": 402,
+    "onTheVenuesReferencePoint": 516,
+    "venues": 137
+  },
+  "changes": {
+    "from": "0.2.0",
+    "sheetReadOn": [
+      "2026-12-25",
+      "2026-12-25"
+    ],
+    "figures": {
+      "inVenue": [
+        189,
+        588
+      ],
+      "listedInVenue": [
+        189,
+        588
+      ],
+      "venues": [
+        79,
+        137
+      ],
+      "noPoint": [
+        914,
+        525
+      ],
+      "listedNoPoint": [
+        776,
+        387
+      ],
+      "venueMarks": [
+        51,
+        71
+      ],
+      "inHoods": [
+        200,
+        410
+      ],
+      "hoods": [
+        81,
+        93
+      ]
+    },
+    "groups": {
+      "unstated": [
+        527,
+        468
+      ],
+      "mall": [
+        699,
+        758
+      ]
+    },
+    "marks": {
+      "marginLeftOut": 17,
+      "notUsedBecauseThePictureShowsATelephoneNumber": 0
+    },
+    "byReview": 402
+  },
   "data": {
     "master": {
       "title": "CityMETER Beauty Clinic Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "07a091669face7571c20c47a53f58a8ab9a918072c522f5edfe17d5dad924d95",
+      "exportSha256": "14f825e54b910fcc5dec3b2d9e7ff5ac69bdc438796754713496a574c982856a",
       "exportedOn": "2026-12-25",
       "rows": 1323
     },
@@ -107,15 +171,15 @@
       "en": "One count per beauty-clinic branch a brand's own source lists, with a province; product centres, duplicates and listings the research register holds are not counted."
     },
     "files": {
-      "data/shops.json": "499fa87af92513ead99d8b76f8e61a77741f12b6239a66112184f3c5b75280d1",
-      "data/neighborhoods.geojson": "6adbe63d672adfaee3cc77d76df8c97e329c1bffd68f501b70a2e67b432e4281",
-      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
-      "data/venue-buildings.geojson": "e9fb5f1eef1a4f0f7a830daa93ab42033e1af46256b462010d3d6ad54f0f0259",
-      "data/brand-logos.json": "6b4c4d32149b242a8f5c47839f1f51859579224191da17114528e64d7686608f",
-      "data/venue-logos.json": "b7f0d7a58061bd8835188f7017404af288e5b715bf5e0b96e3497aefca48e022",
-      "assets/brand-logos.svg": "9b0f6c8e41cf8d27380e85a9763c4bd6c1695c37ade5a2e88988466828baf336",
-      "assets/venue-logos.svg": "ad9d6f44a23ffdb039f9a657c3594dfbd9889d4a0ec55e641e64910093a245a5",
-      "assets/brand-logos-manifest.json": "ef3bfda11e6f03bbd3aab7e77a4547f31c5029451b0c53ac2f32c9d033a091c1"
+      "data/shops.json": "2b0b20ea29e670424e9b3e889b76f61ffe935d9a7d4efff5032c11306b55c3f7",
+      "data/neighborhoods.geojson": "f13b20bf272ffbec38990daaf46ce649ab6531a5113f6cd84891a5236e7ba870",
+      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
+      "data/venue-buildings.geojson": "6e5a2d0f52b00ce6f8220301a569e45274a77b618d930e2ba10cbf3aa6091adb",
+      "data/brand-logos.json": "d8418d46740a0e8c6b22efb2dafd1679afdccd6a5cfb72cee7131521d1123724",
+      "data/venue-logos.json": "5cc363ff2db5b3aec54985cff2145feb721afd73957f04472443730f4c76ccaf",
+      "assets/brand-logos.svg": "1cea90e4a2aa98c45b2f7694e2bc4f7ad91d588111b7a6276b8e93d293277590",
+      "assets/venue-logos.svg": "8628195c20b8b230a549b9c4b38484453a3ba3ed0abf723f1b6f76784dd29a89",
+      "assets/brand-logos-manifest.json": "247ad0ada4f60ef52ffbaaaa81529920fa8483664ce1cb25894bb6deb4618fb8"
     },
     "counts": {
       "records": 1323,
@@ -123,22 +187,22 @@
       "waiting": 304,
       "withProvince": 1315,
       "outOfTotals": 40,
-      "placed": 409,
+      "placed": 798,
       "placedBy": {
-        "venue": 119,
+        "venue": 516,
         "own": 101,
-        "unverified": 187,
+        "unverified": 179,
         "host": 2
       },
       "brands": 153,
       "listedBrands": 139,
       "provinces": 74,
-      "venues": 79,
-      "neighbourhoods": 81,
-      "inNeighbourhoods": 200,
+      "venues": 137,
+      "neighbourhoods": 93,
+      "inNeighbourhoods": 410,
       "segments": {
-        "unstated": 519,
-        "mall": 676,
+        "unstated": 460,
+        "mall": 735,
         "other_host": 11,
         "office": 40,
         "standalone": 37
@@ -175,11 +239,12 @@
       "notShown": {
         "no_file_in_register": 4
       },
-      "spriteBytes": 1215753
+      "marginLeftOut": 17,
+      "spriteBytes": 1244427
     },
     "venues": {
-      "withMark": 51,
-      "of": 79
+      "withMark": 71,
+      "of": 137
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },

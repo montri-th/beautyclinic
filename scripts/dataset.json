@@ -23,6 +23,19 @@
    ]
   }
  ],
+ "segmentFromVenue": {
+  "when": "unstated",
+  "kinds": {
+   "mall": "mall",
+   "community": "mall",
+   "hoststore": "mall",
+   "component": "mall",
+   "outlet": "mall",
+   "market": "mall",
+   "fuel": "other_host"
+  }
+ },
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "clinic_count_role": [
@@ -142,7 +155,8 @@
    "status": "common_retail_venue_link_status",
    "ok": [
     "source_supported_match",
-    "source_qualified_named_host_identity"
+    "source_qualified_named_host_identity",
+    "candidate_confirmed_by_citymeter_review"
    ]
   }
  ],
