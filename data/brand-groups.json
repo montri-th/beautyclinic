@@ -1,0 +1,32 @@
+{
+ "schema": "citymeter-brand-groups/1",
+ "asOf": "2026-12-30",
+ "source": {
+  "th": "ชีตวิจัยบริษัทแม่ของแบรนด์ ทีมวิจัย Landometer อ่าน 30 ธ.ค. 2569 แต่ละแบรนด์มีหน้าอ้างอิงที่ผู้อ่านคนที่สองเปิดแล้วพบข้อความนั้น",
+  "en": "Research sheet of brands’ parent companies, Landometer research team, read 30 Dec 2026; each brand has a page where a second reader found it said"
+ },
+ "brands": 3,
+ "groups": {
+  "BCLB-565b23c8edb6": {
+   "group": "Aura Wellness",
+   "th": "ออร่า เวลเนส",
+   "basis": "official page",
+   "source": "Aura Wellness",
+   "url": "https://aurawellness.com/th/aura-wellness-trusting-t-beauty-for-a-global-stage/"
+  },
+  "BCLB-a0a7604ee4b3": {
+   "group": "SLC Group",
+   "th": "เอสแอลซี กรุ๊ป",
+   "basis": "official page",
+   "source": "S’RENE by SLC",
+   "url": "https://www.srenebyslc.com/en/%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%A3%E0%B8%B2-2/"
+  },
+  "BCLB-ed1fbcca181e": {
+   "group": "Aura Wellness",
+   "th": "ออร่า เวลเนส",
+   "basis": "official page",
+   "source": "Aura Wellness",
+   "url": "https://aurawellness.com/th/aura-wellness-10-years/"
+  }
+ }
+}
