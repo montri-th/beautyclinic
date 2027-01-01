@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-beauty-clinic",
-  "productVersion": "0.3.11",
+  "productVersion": "0.3.12",
   "updatedOn": "2027-01-01",
   "language": "th-TH",
   "languages": [
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/beautyclinic",
   "liveUrl": "https://montri-th.github.io/beautyclinic/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/beautyclinic/",
-  "releaseTag": "20270101-r1",
+  "releaseTag": "20270101-r4",
   "delivery": {
-    "cacheTag": "?v=20270101-r1"
+    "cacheTag": "?v=20270101-r4"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.14.0"
+    "version": "0.15.0"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -51,7 +51,7 @@
     "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
     "records": 1323,
     "passTheCountRule": 1019,
-    "withoutAProvince": 8,
+    "withoutAProvince": 5,
     "outOfTotals": 40,
     "positionNotVerified": 178
   },
@@ -66,10 +66,10 @@
       "read": "one province at a time, when it is opened"
     },
     "listings": {
-      "withProvince": 1315,
-      "withDistrict": 620,
-      "withSubdistrict": 620,
-      "withoutAUsablePoint": 695,
+      "withProvince": 1318,
+      "withDistrict": 811,
+      "withSubdistrict": 811,
+      "withoutAUsablePoint": 507,
       "pointInAnotherDistrict": 0,
       "pointOutsideTheOutlines": 0
     }
@@ -96,16 +96,16 @@
       "areas": [
         "CMN-TH-XE4EE678023",
         "CMN-TH-0001",
-        "CMN-TH-7E7A5ECD6B"
+        "CMN-TH-0006"
       ],
       "names": [
         "รังสิต–ฟิวเจอร์พาร์ค",
         "สยาม",
-        "ย่านเซ็นทรัลพระราม 2"
+        "ห้าแยกลาดพร้าว–พหลโยธิน"
       ],
-      "brands": 50,
+      "brands": 58,
       "totalBrands": 153,
-      "listings": 91,
+      "listings": 111,
       "totalListings": 1283
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
@@ -153,8 +153,8 @@
     "master": {
       "title": "CityMETER Beauty Clinic Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "b85b90d031bc830a82da30ed31ef6cad38a7212528f3c395c029b207b162ee17",
-      "exportedOn": "2026-12-26",
+      "exportSha256": "bbeee2d7549af5b639907c4c7ba34860634da6af533dbb4b0b8dc47886a4e00a",
+      "exportedOn": "2027-01-01",
       "rows": 1323
     },
     "countRule": {
@@ -162,10 +162,10 @@
       "en": "One count per beauty-clinic branch a brand's own source lists, with a province; product centres, duplicates and listings the research register holds are not counted."
     },
     "files": {
-      "data/shops.json": "22eca7bfa254a8d3c786ebfdbd9200d69cf52c03a77666670d6b3b4de2cf01f1",
-      "data/neighborhoods.geojson": "570850be190c2c34ff8527cd38d11173f65b46cf20343033a3227a0ceee010e6",
-      "data/provinces.geojson": "366d599b4b6233b787fcd19c6dbbfedeaec112da044eb88d85feba93cc4d1ceb",
-      "data/venue-buildings.geojson": "09fa3c1eecd47200c2cfd2a07947e050aed5a360d61ae9c8e2cc9c1e67be0333",
+      "data/shops.json": "48b597e0656dfbb9f28f1d04526737899736f6a0404d7bb09e72fd31d69d35dc",
+      "data/neighborhoods.geojson": "d9c076f6aaf33f3cb3234490ef72c079a5a7263443235df80c39c04132484db2",
+      "data/provinces.geojson": "c53957d13d552570f7331b2c7cc0943a9dbba20f9555aa31e0ff2239dcbdc6b9",
+      "data/venue-buildings.geojson": "7e24e23345972ced70319e85dc3dfe84a2595eea58721da8e28140ce95511699",
       "data/brand-logos.json": "5d4134c47a61d0d3bbeea8cf0ea675d6ddfb0a2cfe26b4ec89d7df21c1fafcb4",
       "data/venue-logos.json": "32c1c57d1829de37ed7671a60c62185bfbe26be5a1ff2143e43767bfe9f42b56",
       "assets/brand-logos.svg": "1cea90e4a2aa98c45b2f7694e2bc4f7ad91d588111b7a6276b8e93d293277590",
@@ -176,21 +176,21 @@
       "records": 1323,
       "listed": 1019,
       "waiting": 304,
-      "withProvince": 1315,
+      "withProvince": 1318,
       "outOfTotals": 40,
-      "placed": 798,
+      "placed": 989,
       "placedBy": {
         "venue": 517,
-        "own": 101,
-        "unverified": 178,
-        "host": 2
+        "host": 190,
+        "own": 104,
+        "unverified": 178
       },
       "brands": 153,
       "listedBrands": 139,
       "provinces": 74,
       "venues": 138,
-      "neighbourhoods": 93,
-      "inNeighbourhoods": 410,
+      "neighbourhoods": 128,
+      "inNeighbourhoods": 556,
       "segments": {
         "unstated": 459,
         "mall": 736,
@@ -211,7 +211,7 @@
       "2026-11-03",
       "2026-11-08"
     ],
-    "exportedOn": "2026-12-26"
+    "exportedOn": "2027-01-01"
   },
   "areaContext": {
     "measure": "population-age-15-59",
