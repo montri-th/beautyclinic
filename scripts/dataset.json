@@ -128,10 +128,13 @@
  ],
  "point": {
   "own": [
-   "selected_branch_point"
+   "selected_branch_point",
+   "osm_element_matched",
+   "published_point_cited"
   ],
   "host": [
-   "host_place_point"
+   "host_place_point",
+   "host_venue_linked"
   ],
   "unverified": [
    "not_selected"
